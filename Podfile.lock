@@ -1,0 +1,16 @@
+PODS:
+  - MMLanScan (3.0.0)
+
+DEPENDENCIES:
+  - MMLanScan
+
+SPEC REPOS:
+  trunk:
+    - MMLanScan
+
+SPEC CHECKSUMS:
+  MMLanScan: 86a0f77edbf163be30c1f58321469c7c8ce4c50e
+
+PODFILE CHECKSUM: ae14bd3ad74b4d034d456bfc42413bdc06f09b71
+
+COCOAPODS: 1.16.2
